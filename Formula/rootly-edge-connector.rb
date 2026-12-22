@@ -5,21 +5,21 @@
 class RootlyEdgeConnector < Formula
   desc "Rootly Edge Connector - Execute custom actions in response to Rootly events"
   homepage "https://github.com/rootlyhq/rootly-edge-connector"
-  version "0.0.5"
+  version "0.0.6"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rootlyhq/rootly-edge-connector/releases/download/v0.0.5/rootly-edge-connector_0.0.5_darwin_amd64.tar.gz"
-      sha256 "e5180e50e9bfa3b7168383a336166ad6a5eb3816e43ba480c2b7c05eb5b5eec2"
+      url "https://github.com/rootlyhq/rootly-edge-connector/releases/download/v0.0.6/rootly-edge-connector_0.0.6_darwin_amd64.tar.gz"
+      sha256 "4da2a28fe245f3fd00eac86174e4ab065ed4aad61b7d2b10d7da2a53ea11ffc7"
 
       define_method(:install) do
         bin.install "rootly-edge-connector"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rootlyhq/rootly-edge-connector/releases/download/v0.0.5/rootly-edge-connector_0.0.5_darwin_arm64.tar.gz"
-      sha256 "f3517de66f2fd7debea52f14f33e5a3003fdf2951033d7e2afdb2a2e86aca7e4"
+      url "https://github.com/rootlyhq/rootly-edge-connector/releases/download/v0.0.6/rootly-edge-connector_0.0.6_darwin_arm64.tar.gz"
+      sha256 "1e85a5bf1452b1a7202efc8642a51053eb21f4fe86f9012b5c5716b9b9a826d6"
 
       define_method(:install) do
         bin.install "rootly-edge-connector"
@@ -29,22 +29,22 @@ class RootlyEdgeConnector < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rootlyhq/rootly-edge-connector/releases/download/v0.0.5/rootly-edge-connector_0.0.5_linux_amd64.tar.gz"
-      sha256 "d3265d3c4914d83a9da22b9ebb5ca3a722a9734a2e008cc68318a4f5ef73e78f"
+      url "https://github.com/rootlyhq/rootly-edge-connector/releases/download/v0.0.6/rootly-edge-connector_0.0.6_linux_amd64.tar.gz"
+      sha256 "b20fd796e18acdb637ac5a163f56904f8ac3ea833e367d493ed612a30f4adbde"
       define_method(:install) do
         bin.install "rootly-edge-connector"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/rootlyhq/rootly-edge-connector/releases/download/v0.0.5/rootly-edge-connector_0.0.5_linux_arm.tar.gz"
-      sha256 "7419de9c976be1116e386e3f6e5475a6cf0be34029daad54d38d0016d02782a5"
+      url "https://github.com/rootlyhq/rootly-edge-connector/releases/download/v0.0.6/rootly-edge-connector_0.0.6_linux_arm.tar.gz"
+      sha256 "47843eedd40e8038dc1959a54fef98092c6aafe0cbdbd253d6894ea0373c78fa"
       define_method(:install) do
         bin.install "rootly-edge-connector"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rootlyhq/rootly-edge-connector/releases/download/v0.0.5/rootly-edge-connector_0.0.5_linux_arm64.tar.gz"
-      sha256 "a12fe865ff004b54987397b82a51c0beaf964d630f6f695c275227cf3600d819"
+      url "https://github.com/rootlyhq/rootly-edge-connector/releases/download/v0.0.6/rootly-edge-connector_0.0.6_linux_arm64.tar.gz"
+      sha256 "6c03cc100a0e5e72dedfe8db97ba32fbaa71fbb54cdaeb74023bfe36aa0c7eae"
       define_method(:install) do
         bin.install "rootly-edge-connector"
       end
