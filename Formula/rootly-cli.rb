@@ -5,20 +5,20 @@
 class RootlyCli < Formula
   desc "Rootly CLI for managing incidents, alerts, and workflows"
   homepage "https://rootly.com"
-  version "0.6.2"
+  version "0.6.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rootlyhq/rootly-cli/releases/download/v0.6.2/rootly-cli_0.6.2_darwin_amd64.tar.gz"
-      sha256 "bc678ec4de95e412a5616cf775bd187a7d22346c77c0b725f3b04bee29a76826"
+      url "https://github.com/rootlyhq/rootly-cli/releases/download/v0.6.3/rootly-cli_0.6.3_darwin_amd64.tar.gz"
+      sha256 "c32ebd8bbac4af7069420784b2053dcb776f9b0e6207bacc143b28760ff1ebc1"
 
       define_method(:install) do
         bin.install "rootly"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rootlyhq/rootly-cli/releases/download/v0.6.2/rootly-cli_0.6.2_darwin_arm64.tar.gz"
-      sha256 "0f463b4296827924426130f2126c554711eb76661b9ba8a6c7396f91a308842d"
+      url "https://github.com/rootlyhq/rootly-cli/releases/download/v0.6.3/rootly-cli_0.6.3_darwin_arm64.tar.gz"
+      sha256 "8c8b601263707d97800c3a427c7c30715870f46812ee62c5a7c8bfafac29f20c"
 
       define_method(:install) do
         bin.install "rootly"
@@ -28,15 +28,15 @@ class RootlyCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rootlyhq/rootly-cli/releases/download/v0.6.2/rootly-cli_0.6.2_linux_amd64.tar.gz"
-      sha256 "1c9f2c2ccc7522dbccef4ee9ee786a694bb5289fb0e049b5f4a8638b23787359"
+      url "https://github.com/rootlyhq/rootly-cli/releases/download/v0.6.3/rootly-cli_0.6.3_linux_amd64.tar.gz"
+      sha256 "141157660de2188e219996863f2e6d4d9a2f6de7c190a363e5c619a5224bd3ee"
       define_method(:install) do
         bin.install "rootly"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rootlyhq/rootly-cli/releases/download/v0.6.2/rootly-cli_0.6.2_linux_arm64.tar.gz"
-      sha256 "43ed32b8e05ceabfe956f3265cba51930d1d7494d17ef70dcbd497d0d33fa5f4"
+      url "https://github.com/rootlyhq/rootly-cli/releases/download/v0.6.3/rootly-cli_0.6.3_linux_arm64.tar.gz"
+      sha256 "fd08906831b7043303889b5a9670f2c84a786dad63913fd0c58bf0394876ad41"
       define_method(:install) do
         bin.install "rootly"
       end
