@@ -5,20 +5,20 @@
 class RootlyCatalogSync < Formula
   desc "Sync external catalog data into Rootly"
   homepage "https://github.com/rootlyhq/rootly-catalog-sync"
-  version "0.5.2"
+  version "0.5.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rootlyhq/rootly-catalog-sync/releases/download/v0.5.2/rootly-catalog-sync_0.5.2_darwin_amd64.tar.gz"
-      sha256 "5bee6f929dff002bf594de2e07e72c755c216526e4a55cab2f3cc2fd36fbe2a1"
+      url "https://github.com/rootlyhq/rootly-catalog-sync/releases/download/v0.5.3/rootly-catalog-sync_0.5.3_darwin_amd64.tar.gz"
+      sha256 "7612a89769c27a457c540f153f232184aa31977012122a1b22b01c929332d116"
 
       define_method(:install) do
         bin.install "rootly-catalog-sync"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rootlyhq/rootly-catalog-sync/releases/download/v0.5.2/rootly-catalog-sync_0.5.2_darwin_arm64.tar.gz"
-      sha256 "94c123f16ffdec161657e28d9ec04516cb8dbb28df3e8299bba7b38fe0a17e09"
+      url "https://github.com/rootlyhq/rootly-catalog-sync/releases/download/v0.5.3/rootly-catalog-sync_0.5.3_darwin_arm64.tar.gz"
+      sha256 "e6ea507bdf5fe91acb6f67f5273c2d00e235f7578a4c0c332e15e1c193af248b"
 
       define_method(:install) do
         bin.install "rootly-catalog-sync"
@@ -28,15 +28,15 @@ class RootlyCatalogSync < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rootlyhq/rootly-catalog-sync/releases/download/v0.5.2/rootly-catalog-sync_0.5.2_linux_amd64.tar.gz"
-      sha256 "a5ca695034f624c715aee18b28d56e7e87020c4a24e5a0be0687ec68208563b6"
+      url "https://github.com/rootlyhq/rootly-catalog-sync/releases/download/v0.5.3/rootly-catalog-sync_0.5.3_linux_amd64.tar.gz"
+      sha256 "7a27927c49fb7f279b29b0ee1d110371a70bc6acd2db26be6ce6a1aaa0257a3e"
       define_method(:install) do
         bin.install "rootly-catalog-sync"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rootlyhq/rootly-catalog-sync/releases/download/v0.5.2/rootly-catalog-sync_0.5.2_linux_arm64.tar.gz"
-      sha256 "b117e929167fde6e0c825475bfad39a4f6075560e687714dce0762337a153e20"
+      url "https://github.com/rootlyhq/rootly-catalog-sync/releases/download/v0.5.3/rootly-catalog-sync_0.5.3_linux_arm64.tar.gz"
+      sha256 "3e99dc8ba4a9ac6db3505ec0a5758262fcc456694ea4ee4d9a2ac2759e3d15f3"
       define_method(:install) do
         bin.install "rootly-catalog-sync"
       end
